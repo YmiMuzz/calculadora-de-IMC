@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header   {
+  text-align: center;
+  background-color: #48cae4;
+  color: white;
+  padding: 1rem;
+}
+
+.container {
+  max-width: 450px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input[type="number"]   
+{
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+input[type="submit"]{
+  background-color: #0096c7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-size: 1rem;
+}
+
+input[type="submit"]:hover {
+  background-color: #0077b6;
+}
+
+.resultado{
+  text-align: center;
+  margin-top: 2rem;
+  display: none; /*none para no mostrar hasta que se haya calculado */
+}
